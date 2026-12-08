@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="FABRICE AI PRONOSTICS - Analyse statistique des matchs de football.">
+  <title>FABRICE AI PRONOSTICS</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">FA</div>
+      <div>
+        <h1>FABRICE AI</h1>
+        <p>PRONOSTICS FOOTBALL</p>
+      </div>
+    </div>
+    <span class="status"><i></i> Scanner</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">ANALYSE FOOTBALL INTELLIGENTE</p>
+      <h2>Les statistiques avant les paris.</h2>
+      <p>Analyse les rencontres disponibles et recherche les marchés présentant un intérêt statistique.</p>
+      <button id="scanButton">Scanner les matchs</button>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <h2>Scanner des matchs</h2>
+          <p>Choisis une date pour consulter les rencontres disponibles.</p>
+        </div>
+      </div>
+      <label for="matchDate">Date des matchs</label>
+      <input id="matchDate" type="date">
+      <div id="scanStatus" role="status">En attente du lancement du scanner.</div>
+    </section>
+
+    <section class="panel">
+      <h2>Résultats de l'analyse</h2>
+      <div id="results">
+        <p class="empty">Aucune analyse pour le moment.</p>
+      </div>
+    </section>
+
+    <p class="disclaimer">Les analyses sont indicatives. Aucun pari n'est garanti. Si les données sont insuffisantes, aucun pari ne sera proposé.</p>
+  </main>
+
+  <footer>© FABRICE AI PRONOSTICS</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
