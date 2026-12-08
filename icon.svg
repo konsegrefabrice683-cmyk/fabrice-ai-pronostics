@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#347fe0"/><stop offset="1" stop-color="#60d5b0"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="#101827"/><rect x="34" y="34" width="444" height="444" rx="96" fill="url(#g)"/>
+<path d="M256 92l132 76v176l-132 76-132-76V168z" fill="none" stroke="#07172b" stroke-width="18"/>
+<path d="M256 92v328M124 168l264 176M388 168L124 344" stroke="#07172b" stroke-width="12" opacity=".75"/>
+<text x="256" y="286" font-family="Arial,sans-serif" font-size="108" font-weight="900" text-anchor="middle" fill="#07172b">FA</text>
+</svg>
