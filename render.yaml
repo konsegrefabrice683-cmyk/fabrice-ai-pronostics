@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: fabrice-ai-pronostics
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: API_FOOTBALL_KEY
+        sync: false
+      - key: APP_TIMEZONE
+        value: Africa/Ouagadougou
